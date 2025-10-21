@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@media (max-width: 390px) {
+  .column {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
